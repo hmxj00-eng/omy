@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MWD Semester 4</title>
+<link href="styles.css" rel="stylesheet" type="text/css">
+<link href="styledropdownmenu.css" rel="stylesheet" type="text/css">
+<link href="programs.css" rel="stylesheet" type="text/css">
+<link href="MWD_Semesters.css" rel="stylesheet" type="text/css">
+<link href="auth.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="wraper">
+  <div class="datetime">
+    <div class="date" id="today">October 11, 2025</div>
+    <div class="login" id="loginBtn" title="Login / Sign Up">Login</div>
+    <div class="search">
+      <input type="text" id="searchitem" placeholder="Enter your content to search" autocomplete="off">
+      <button type="button" id="searchbtn">Search</button>
+      <div id="searchresults"></div>
+    </div>
+  </div>
+  <div class="header">
+    <div class="logo1"><img src="Ulogo.png" alt=""/></div>
+    <div class="banner"><img src="Jazan_University_MWD212_banner.jpg" alt=""/></div>
+    <div class="logo2"><img src="jz1.jpg" alt=""/></div>
+  </div>
+  <div class="navbar">
+    <div class="menuitem1">About</div>
+    <div class="dropdown">
+      <button class="dropbtn">Programs &#9660;</button>
+      <div class="dropdown-content">
+        <a href="index.html">Multimedia Web Technologies</a>
+        <a href="#dev">Cyber Security</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">Faculty &#9660;</button>
+      <div class="dropdown-content">
+        <a href="index.html">Multimedia Web Technologies</a>
+        <a href="#dev">Cyber Security</a>
+      </div>
+    </div>
+    <div class="menuitem4">Events</div>
+    <div class="menuitem5">Contact Us</div>
+  </div>
+
+  <div class="maincontent">
+
+    <div class="content1">
+      <div id="apDiv1"><a href="semester1.html">Semester 1</a></div>
+      <div id="apDiv2"><a href="semester2.html">Semester 2</a></div>
+      <div id="apDiv3"><a href="index.html">Semester 3</a></div>
+      <!-- Task 1: Semester 4 menu button -->
+      <div id="apDiv4" class="current"><a href="semester4.html">Semester 4</a></div>
+    </div>
+
+    <div class="content2"></div>
+
+    
+    <div id="apDiv5"><b>Course 1</b></div>
+    <div id="apDiv6"><b>Course 2</b></div>
+    <div id="apDiv7"><b>Course 3</b></div>
+
+    <!-- Course names, second row -->
+    <div id="apDiv8"><b>Course 4</b></div>
+    <!-- Task 2: remaining course names -->
+    <div id="apDiv9"><b>Course 5</b></div>
+    <div id="apDiv10"><b>Course 6</b></div>
+
+    
+    <div id="apDiv13"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    <div id="apDiv12"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    <div id="apDiv17"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    
+    <div id="apDiv14"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    <div id="apDiv15"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    <div id="apDiv16"><h3>Description of the Course</h3> Course details for Semester 4 will be added here.</div>
+
+    
+  </div>
+
+  <div class="footer">&copy;2025 Designed by Mohammed Mukkaram Ali, Lecturer, Applied College, Jazan University</div>
+</div>
+
+<!-- Login / Sign Up pop-up (opens when "Login" is clicked) -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-box">
+    <button type="button" class="auth-close" id="authClose" aria-label="Close">&times;</button>
+
+    <div class="auth-panel login-panel" id="loginPage">
+      <form class="auth-card" id="loginForm">
+        <h2>Welcome Back</h2>
+        <p class="sub">Sign in to your account to continue</p>
+        <label for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+        <label for="loginPass">Password</label>
+        <input type="password" id="loginPass" placeholder="Enter your password" required>
+        <button type="submit" class="btn-signin">Sign In</button>
+        <div class="form-msg" id="loginMsg"></div>
+        <hr class="divider">
+        <a href="#" class="auth-link">Forgot your password?</a>
+        <div class="have">Don&rsquo;t have an account? <a id="gotoSignup">Sign up</a></div>
+      </form>
+    </div>
+
+    <div class="auth-panel signup-panel active" id="signupPage">
+      <form class="auth-card signup-card" id="signupForm">
+        <h2>Sign Up</h2>
+        <p class="sub">Create a new account</p>
+        <div class="field">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 4a3 3 0 110 6 3 3 0 010-6zm0 14.2a8 8 0 01-6-2.7c.03-2 4-3.1 6-3.1s5.97 1.1 6 3.1a8 8 0 01-6 2.7z"/></svg>
+          <input type="text" id="signupName" placeholder="Name" required>
+        </div>
+        <div class="field">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <input type="email" id="signupEmail" placeholder="E-mail" required>
+        </div>
+        <div class="field">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M18 8h-1V6a5 5 0 00-10 0v2H6a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V10a2 2 0 00-2-2zM9 6a3 3 0 016 0v2H9V6z"/></svg>
+          <input type="password" id="signupPass" placeholder="Password" required>
+          <button type="button" class="eye" data-target="signupPass" aria-label="Show or hide password">&#128065;</button>
+        </div>
+        <label class="terms"><input type="checkbox" required> I read and agree to <a href="#">Terms &amp; Conditions</a></label>
+        <button type="submit" class="btn-create">CREATE ACCOUNT</button>
+        <div class="form-msg" id="signupMsg"></div>
+        <div class="have">Already have an account? <a id="gotoSignin">Sign in</a></div>
+      </form>
+    </div>
+  </div>
+</div>
+<script src="search.js"></script>
+<script>
+/* Keep the page looking the same on big screens (same as 120% zoom on a 1920px screen) */
+function fit() {
+  document.documentElement.style.zoom = Math.max(1, window.innerWidth / 1600);
+}
+fit();
+window.addEventListener('resize', fit);
+
+/* Live date: shows today's date and updates itself (e.g. 18 Oct -> 19 Oct after midnight) */
+function showDate() {
+  document.getElementById('today').textContent =
+    new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+}
+showDate();
+setInterval(showDate, 60000);
+</script>
+</body>
+</html>

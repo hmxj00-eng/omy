@@ -1,0 +1,63 @@
+@charset "utf-8";
+
+#apDiv1 {
+position: absolute;
+left: 15px;
+top: 250px;
+width: 140px;
+height: 27px;
+z-index: 1;
+font-size: 30px;
+text-align: center;
+background-color: #000099;
+border-radius: 15px;
+border-color: #FF3;
+padding: 20px;
+}
+#apDiv2 {
+position: absolute;
+left: 18px;
+top: 325px;
+width: 140px;
+height: 27px;
+z-index: 2;
+font-size: 30px;
+text-align: center;
+background-color: #000099;
+border-radius: 15px;
+border-color: #FF3;
+padding: 20px;
+}
+#apDiv3 {
+position: absolute;
+left: 18px;
+top: 400px;
+width: 140px;
+height: 27px;
+z-index: 3;
+font-size: 30px;
+text-align: center;
+background-color: #000099;
+border-radius: 15px;
+border-color: #FF3;
+padding: 20px;
+}
+#apDiv4 {
+position: absolute;
+left: 23px;
+top: 480px;
+width: 140px;
+height: 27px;
+z-index: 4;
+font-size: 30px;
+text-align: center;
+background-color: #000099;
+border-radius: 15px;
+border-color: #FF3;
+padding: 20px;
+}
+#apDiv18 {
+background-color: #033;
+height: 127px;
+width: 172px;
+}

@@ -1,0 +1,86 @@
+@charset "utf-8";
+
+#apDiv1 {
+position:absolute;
+left:2.2%;
+top:229px;
+width:12%;
+height:27px;
+z-index:1;
+font-size:2.4vw;
+white-space:nowrap;
+text-align:center;
+background-color:#000099;
+border-radius:15px;
+border-color:#FF3;
+padding:20px;
+}
+#apDiv2 {
+position:absolute;
+left:2.2%;
+top:324px;
+width:12%;
+height:27px;
+z-index:2;
+font-size:2.4vw;
+white-space:nowrap;
+text-align:center;
+background-color:#000099;
+border-radius:15px;
+border-color:#FF3;
+padding:20px;
+}
+#apDiv3 {
+position:absolute;
+left:2.6%;
+top:418px;
+width:12%;
+height:27px;
+z-index:3;
+font-size:2.4vw;
+white-space:nowrap;
+text-align:center;
+background-color:#000099;
+border-radius:15px;
+border-color:#FF3;
+padding:20px;
+}
+#apDiv4 {
+position:absolute;
+left:2.4%;
+top:523px;
+width:12%;
+height:27px;
+z-index:4;
+font-size:2.4vw;
+white-space:nowrap;
+text-align:center;
+background-color:#000099;
+border-radius:15px;
+border-color:#FF3;
+padding:20px;
+}
+#apDiv5 { position:absolute; left:24%; top:276px; width:22%; height:31px; z-index:5; }
+#apDiv6 { position:absolute; left:49%; top:276px; width:22%; height:36px; z-index:6; }
+#apDiv7 { position:absolute; left:74%; top:280px; width:22%; height:36px; z-index:7; }
+#apDiv8 { position:absolute; left:24%; top:503px; width:22%; height:37px; z-index:8; }
+#apDiv9 { position:absolute; left:49%; top:503px; width:22%; height:39px; z-index:9; }
+#apDiv10 { position:absolute; left:74%; top:498px; width:22%; height:51px; z-index:10; }
+#apDiv11 { position:absolute; left:341px; top:329px; width:159px; height:121px; z-index:11; }
+#apDiv12 { position:absolute; left:49%; top:300px; width:22%; height:178px; z-index:12; text-align:justify; overflow:auto; }
+#apDiv13 { position:absolute; left:24%; top:300px; width:22%; height:170px; z-index:13; overflow:auto; text-align:justify; }
+#apDiv14 { position:absolute; left:24%; top:551px; width:22%; height:159px; z-index:14; text-align:justify; overflow:auto; }
+#apDiv15 { position:absolute; left:49%; top:555px; width:22%; height:160px; z-index:15; text-align:justify; overflow:auto; }
+#apDiv16 { position:absolute; left:74%; top:559px; width:22%; height:156px; z-index:16; text-align:justify; overflow:auto; }
+#apDiv17 { position:absolute; left:74%; top:300px; width:22%; height:180px; z-index:17; text-align:justify; overflow:auto; }
+
+
+#apDiv12::-webkit-scrollbar,
+#apDiv13::-webkit-scrollbar,
+#apDiv14::-webkit-scrollbar,
+#apDiv15::-webkit-scrollbar,
+#apDiv16::-webkit-scrollbar,
+#apDiv17::-webkit-scrollbar { display:none; }
+
+.current { outline:3px solid #FF3; }
+#apDiv1 a,#apDiv2 a,#apDiv3 a,#apDiv4 a{ color:inherit; text-decoration:none; }
